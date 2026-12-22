@@ -7,6 +7,8 @@ docs/*
 !docs/images/
 docs/images/*
 !docs/images/settings.png
+!docs/images/demo.webp
+!docs/images/icon.png
 
 # macOS system files
 .DS_Store
